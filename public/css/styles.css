@@ -816,30 +816,30 @@ img {
   .hero-inner {
     gap: 40px;
   }
-
+  
   .hero-media {
     width: min(52%, 600px);
   }
-
+  
   .feature-row {
     gap: 48px;
   }
-
+  
   .contact-layout {
     gap: 48px;
   }
-
+  
   .footer-grid {
     gap: 32px;
   }
   
-    .person {
+  .person {
     width: 100%;
     max-width: 1100;
     margin-inline: auto;
     text-align: center;
   }
-
+  
   .avatar {
     margin-inline: auto;
   }
@@ -849,11 +849,11 @@ img {
   .hero-inner {
     align-items: flex-start;
   }
-
+  
   .hero-text {
     flex: 1 1 380px;
   }
-
+  
   .hero-media {
     width: min(48%, 600px);
   }
@@ -862,19 +862,19 @@ img {
   .contact-layout {
     gap: 40px;
   }
-
+  
   .card-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
+  
   .footer-grid {
     grid-template-columns: 2fr 1fr 1fr;
     display: flex;
     flex-wrap: wrap;
     gap: 32px 140px;
-
+    
   }
-
+  
   .footer-grid > :last-child {
     grid-column: 1 / -1;
   }
@@ -883,9 +883,34 @@ img {
     max-width: 400px;
     margin-inline: auto;
   }
-
+  
   .avatar {
     margin-inline: auto;
+  }
+}
+
+@media (max-width: 834px) {
+  .site-header--home .container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .site-header--home nav {
+    width: 100%;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 12px;
+  }
+
+  .site-header--home .nav-links a {
+    padding: 8px;
+  }
+
+  .site-header--home .nav-links .btn {
+    margin-left: 0;
   }
 }
 
@@ -893,31 +918,31 @@ img {
   body {
     font-size: 16px;
   }
-
+  
   .container {
     width: 100%;
   }
-
+  
   h1 {
     font-size: clamp(34px, 8vw, 40px);
   }
-
+  
   h2 {
     font-size: 30px;
   }
-
+  
   .section {
     padding: 64px 0;
   }
-
+  
   .page-header {
     padding: 56px 0 40px;
   }
-
+  
   .site-header .container {
     flex-wrap: wrap;
   }
-
+  
   .site-header nav {
     max-width: 100%;
   }
@@ -978,6 +1003,7 @@ img {
   .card-grid {
     grid-template-columns: 1fr;
   }
+  
 
   .contact-layout {
     grid-template-columns: 1fr;
